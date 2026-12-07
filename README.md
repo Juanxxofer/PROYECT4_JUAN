@@ -67,6 +67,5 @@ def generar_informe(matriz_sesiones):
         nivel = clasificar_compromiso(duracion, clics)
         print(f"{id_cliente:<18} | {nivel:<20}")
 
-
 sesiones = registrar_sesiones()
 generar_informe(sesiones)
